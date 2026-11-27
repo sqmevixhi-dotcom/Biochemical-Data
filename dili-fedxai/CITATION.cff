@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying article."
+title: "dili-fedxai: Explainable federated learning for drug-induced liver injury prediction (simulation study)"
+license: MIT
+authors:
+  - family-names: Manavadaria
+    given-names: Manthan Sudhirkumar
+  - family-names: Aloni
+    given-names: Sukhada
+  - family-names: Srilakshmi
+    given-names: Garaga
+  - family-names: Lenka
+    given-names: Swathi
+  - family-names: Thirupathi
+    given-names: Shanmuga Priya
+  - family-names: Williams
+    given-names: Duraipandian Richard Prince
+repository-code: "https://github.com/<OWNER>/dili-fedxai"
